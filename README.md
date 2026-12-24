@@ -12,7 +12,9 @@
 
 使用 Node.js 22+ 与 Git。运行 npm run build、npm test、npm run dev；原始渲染器固定在 Octy-10/xmas 的 88eda728a331e36deafcd5948e81aeb0ee06e4bd，生成 public/ 静态文件。所有资源采用相对路径。
 
-GitHub Pages：Settings → Pages → Source 选择 GitHub Actions；首次启用后，推送 main 分支自动验证并部署，也可以从 Actions 手动运行部署工作流。预期地址 https://web.chazjing.icu/Ellie-christmas/，以实际 Pages 配置为准。
+GitHub Pages：Settings → Pages → Source 选择 GitHub Actions；首次启用后，推送 main 分支自动验证并部署，也可以从 Actions 手动运行部署工作流。
+
+[访问 Ellie 的圣诞树](https://web.chazjing.icu/Ellie-christmas/)
 
 ## 致谢
 
